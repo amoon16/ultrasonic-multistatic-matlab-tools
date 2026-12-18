@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research publication and the software release."
+title: "Ultrasonic Multistatic MATLAB Tools"
+authors:
+  - family-names: "Khalil"
+    given-names: "Amoon"
+version: 0.1.0
+license: "MIT"
+type: software
+repository-code: "https://github.com/amoon16/ultrasonic-multistatic-matlab-tools"
+related-identifiers:
+  - type: url
+    value: "https://www.jpier.org/issues/reader.html?pid=22082905"
+    relation: cites
